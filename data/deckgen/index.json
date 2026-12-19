@@ -1,0 +1,1892 @@
+{
+  "schema": "furuyoni.static_deckgen.v3",
+  "has_first_player": false,
+  "has_value_head": true,
+  "generated_at": "2026-12-18T03:40:35.554929+00:00",
+  "model": {
+    "label": "Re15 PPO u13000",
+    "checkpoint": "milestone_013000.pt"
+  },
+  "megami": [
+    "ユリナ",
+    "サイネ",
+    "ヒミカ",
+    "トコヨ",
+    "オボロ",
+    "ユキヒ",
+    "シンラ",
+    "ハガネ",
+    "チカゲ",
+    "クルル",
+    "サリヤ",
+    "ライラ",
+    "ウツロ",
+    "コルヌ",
+    "メグミ"
+  ],
+  "card_vocab": [
+    "YURINA-O-N-1",
+    "YURINA-O-N-2",
+    "YURINA-O-N-3",
+    "YURINA-O-N-4",
+    "YURINA-O-N-5",
+    "YURINA-O-N-6",
+    "YURINA-O-N-7",
+    "YURINA-O-S-1",
+    "YURINA-O-S-2",
+    "YURINA-O-S-3",
+    "YURINA-O-S-4",
+    "SAINE-O-N-1",
+    "SAINE-O-N-2",
+    "SAINE-O-N-3",
+    "SAINE-O-N-4",
+    "SAINE-O-N-5",
+    "SAINE-O-N-6",
+    "SAINE-O-N-7",
+    "SAINE-O-S-1",
+    "SAINE-O-S-2",
+    "SAINE-O-S-3",
+    "SAINE-O-S-4",
+    "HIMIKA-O-N-1",
+    "HIMIKA-O-N-2",
+    "HIMIKA-O-N-3",
+    "HIMIKA-O-N-4",
+    "HIMIKA-O-N-5",
+    "HIMIKA-O-N-6",
+    "HIMIKA-O-N-7",
+    "HIMIKA-O-S-1",
+    "HIMIKA-O-S-2",
+    "HIMIKA-O-S-3",
+    "HIMIKA-O-S-4",
+    "TOKOYO-O-N-1",
+    "TOKOYO-O-N-2",
+    "TOKOYO-O-N-3",
+    "TOKOYO-O-N-4",
+    "TOKOYO-O-N-5",
+    "TOKOYO-O-N-6",
+    "TOKOYO-O-N-7",
+    "TOKOYO-O-S-1",
+    "TOKOYO-O-S-2",
+    "TOKOYO-O-S-3",
+    "TOKOYO-O-S-4",
+    "OBORO-O-N-1",
+    "OBORO-O-N-2",
+    "OBORO-O-N-3",
+    "OBORO-O-N-4",
+    "OBORO-O-N-5",
+    "OBORO-O-N-6",
+    "OBORO-O-N-7",
+    "OBORO-O-S-1",
+    "OBORO-O-S-2",
+    "OBORO-O-S-3",
+    "OBORO-O-S-4",
+    "YUKIHI-O-N-1",
+    "YUKIHI-O-N-2",
+    "YUKIHI-O-N-3",
+    "YUKIHI-O-N-4",
+    "YUKIHI-O-N-5",
+    "YUKIHI-O-N-6",
+    "YUKIHI-O-N-7",
+    "YUKIHI-O-S-1",
+    "YUKIHI-O-S-2",
+    "YUKIHI-O-S-3",
+    "YUKIHI-O-S-4",
+    "SHINRA-O-N-1",
+    "SHINRA-O-N-2",
+    "SHINRA-O-N-3",
+    "SHINRA-O-N-4",
+    "SHINRA-O-N-5",
+    "SHINRA-O-N-6",
+    "SHINRA-O-N-7",
+    "SHINRA-O-S-1",
+    "SHINRA-O-S-2",
+    "SHINRA-O-S-3",
+    "SHINRA-O-S-4",
+    "HAGANE-O-N-1",
+    "HAGANE-O-N-2",
+    "HAGANE-O-N-3",
+    "HAGANE-O-N-4",
+    "HAGANE-O-N-5",
+    "HAGANE-O-N-6",
+    "HAGANE-O-N-7",
+    "HAGANE-O-S-1",
+    "HAGANE-O-S-2",
+    "HAGANE-O-S-3",
+    "HAGANE-O-S-4",
+    "CHIKAGE-O-N-1",
+    "CHIKAGE-O-N-2",
+    "CHIKAGE-O-N-3",
+    "CHIKAGE-O-N-4",
+    "CHIKAGE-O-N-5",
+    "CHIKAGE-O-N-6",
+    "CHIKAGE-O-N-7",
+    "CHIKAGE-O-S-1",
+    "CHIKAGE-O-S-2",
+    "CHIKAGE-O-S-3",
+    "CHIKAGE-O-S-4",
+    "KURURU-O-N-1",
+    "KURURU-O-N-2",
+    "KURURU-O-N-3",
+    "KURURU-O-N-4",
+    "KURURU-O-N-5",
+    "KURURU-O-N-6",
+    "KURURU-O-N-7",
+    "KURURU-O-S-1",
+    "KURURU-O-S-2",
+    "KURURU-O-S-3",
+    "KURURU-O-S-4",
+    "SARIYA-O-N-1",
+    "SARIYA-O-N-2",
+    "SARIYA-O-N-3",
+    "SARIYA-O-N-4",
+    "SARIYA-O-N-5",
+    "SARIYA-O-N-6",
+    "SARIYA-O-N-7",
+    "SARIYA-O-S-1",
+    "SARIYA-O-S-2",
+    "SARIYA-O-S-3",
+    "SARIYA-O-S-4",
+    "RAIRA-O-N-1",
+    "RAIRA-O-N-2",
+    "RAIRA-O-N-3",
+    "RAIRA-O-N-4",
+    "RAIRA-O-N-5",
+    "RAIRA-O-N-6",
+    "RAIRA-O-N-7",
+    "RAIRA-O-S-1",
+    "RAIRA-O-S-2",
+    "RAIRA-O-S-3",
+    "RAIRA-O-S-4",
+    "UTSURO-O-N-1",
+    "UTSURO-O-N-2",
+    "UTSURO-O-N-3",
+    "UTSURO-O-N-4",
+    "UTSURO-O-N-5",
+    "UTSURO-O-N-6",
+    "UTSURO-O-N-7",
+    "UTSURO-O-S-1",
+    "UTSURO-O-S-2",
+    "UTSURO-O-S-3",
+    "UTSURO-O-S-4",
+    "KORUNU-O-N-1",
+    "KORUNU-O-N-2",
+    "KORUNU-O-N-3",
+    "KORUNU-O-N-4",
+    "KORUNU-O-N-5",
+    "KORUNU-O-N-6",
+    "KORUNU-O-N-7",
+    "KORUNU-O-S-1",
+    "KORUNU-O-S-2",
+    "KORUNU-O-S-3",
+    "KORUNU-O-S-4",
+    "MEGUMI-O-N-1",
+    "MEGUMI-O-N-2",
+    "MEGUMI-O-N-3",
+    "MEGUMI-O-N-4",
+    "MEGUMI-O-N-5",
+    "MEGUMI-O-N-6",
+    "MEGUMI-O-N-7",
+    "MEGUMI-O-S-1",
+    "MEGUMI-O-S-2",
+    "MEGUMI-O-S-3",
+    "MEGUMI-O-S-4"
+  ],
+  "card_is_special": [
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    false,
+    true,
+    true,
+    true,
+    true
+  ],
+  "megami_cards": {
+    "ユリナ": {
+      "normal": [
+        "YURINA-O-N-1",
+        "YURINA-O-N-2",
+        "YURINA-O-N-3",
+        "YURINA-O-N-4",
+        "YURINA-O-N-5",
+        "YURINA-O-N-6",
+        "YURINA-O-N-7"
+      ],
+      "special": [
+        "YURINA-O-S-1",
+        "YURINA-O-S-2",
+        "YURINA-O-S-3",
+        "YURINA-O-S-4"
+      ]
+    },
+    "サイネ": {
+      "normal": [
+        "SAINE-O-N-1",
+        "SAINE-O-N-2",
+        "SAINE-O-N-3",
+        "SAINE-O-N-4",
+        "SAINE-O-N-5",
+        "SAINE-O-N-6",
+        "SAINE-O-N-7"
+      ],
+      "special": [
+        "SAINE-O-S-1",
+        "SAINE-O-S-2",
+        "SAINE-O-S-3",
+        "SAINE-O-S-4"
+      ]
+    },
+    "ヒミカ": {
+      "normal": [
+        "HIMIKA-O-N-1",
+        "HIMIKA-O-N-2",
+        "HIMIKA-O-N-3",
+        "HIMIKA-O-N-4",
+        "HIMIKA-O-N-5",
+        "HIMIKA-O-N-6",
+        "HIMIKA-O-N-7"
+      ],
+      "special": [
+        "HIMIKA-O-S-1",
+        "HIMIKA-O-S-2",
+        "HIMIKA-O-S-3",
+        "HIMIKA-O-S-4"
+      ]
+    },
+    "トコヨ": {
+      "normal": [
+        "TOKOYO-O-N-1",
+        "TOKOYO-O-N-2",
+        "TOKOYO-O-N-3",
+        "TOKOYO-O-N-4",
+        "TOKOYO-O-N-5",
+        "TOKOYO-O-N-6",
+        "TOKOYO-O-N-7"
+      ],
+      "special": [
+        "TOKOYO-O-S-1",
+        "TOKOYO-O-S-2",
+        "TOKOYO-O-S-3",
+        "TOKOYO-O-S-4"
+      ]
+    },
+    "オボロ": {
+      "normal": [
+        "OBORO-O-N-1",
+        "OBORO-O-N-2",
+        "OBORO-O-N-3",
+        "OBORO-O-N-4",
+        "OBORO-O-N-5",
+        "OBORO-O-N-6",
+        "OBORO-O-N-7"
+      ],
+      "special": [
+        "OBORO-O-S-1",
+        "OBORO-O-S-2",
+        "OBORO-O-S-3",
+        "OBORO-O-S-4"
+      ]
+    },
+    "ユキヒ": {
+      "normal": [
+        "YUKIHI-O-N-1",
+        "YUKIHI-O-N-2",
+        "YUKIHI-O-N-3",
+        "YUKIHI-O-N-4",
+        "YUKIHI-O-N-5",
+        "YUKIHI-O-N-6",
+        "YUKIHI-O-N-7"
+      ],
+      "special": [
+        "YUKIHI-O-S-1",
+        "YUKIHI-O-S-2",
+        "YUKIHI-O-S-3",
+        "YUKIHI-O-S-4"
+      ]
+    },
+    "シンラ": {
+      "normal": [
+        "SHINRA-O-N-1",
+        "SHINRA-O-N-2",
+        "SHINRA-O-N-3",
+        "SHINRA-O-N-4",
+        "SHINRA-O-N-5",
+        "SHINRA-O-N-6",
+        "SHINRA-O-N-7"
+      ],
+      "special": [
+        "SHINRA-O-S-1",
+        "SHINRA-O-S-2",
+        "SHINRA-O-S-3",
+        "SHINRA-O-S-4"
+      ]
+    },
+    "ハガネ": {
+      "normal": [
+        "HAGANE-O-N-1",
+        "HAGANE-O-N-2",
+        "HAGANE-O-N-3",
+        "HAGANE-O-N-4",
+        "HAGANE-O-N-5",
+        "HAGANE-O-N-6",
+        "HAGANE-O-N-7"
+      ],
+      "special": [
+        "HAGANE-O-S-1",
+        "HAGANE-O-S-2",
+        "HAGANE-O-S-3",
+        "HAGANE-O-S-4"
+      ]
+    },
+    "チカゲ": {
+      "normal": [
+        "CHIKAGE-O-N-1",
+        "CHIKAGE-O-N-2",
+        "CHIKAGE-O-N-3",
+        "CHIKAGE-O-N-4",
+        "CHIKAGE-O-N-5",
+        "CHIKAGE-O-N-6",
+        "CHIKAGE-O-N-7"
+      ],
+      "special": [
+        "CHIKAGE-O-S-1",
+        "CHIKAGE-O-S-2",
+        "CHIKAGE-O-S-3",
+        "CHIKAGE-O-S-4"
+      ]
+    },
+    "クルル": {
+      "normal": [
+        "KURURU-O-N-1",
+        "KURURU-O-N-2",
+        "KURURU-O-N-3",
+        "KURURU-O-N-4",
+        "KURURU-O-N-5",
+        "KURURU-O-N-6",
+        "KURURU-O-N-7"
+      ],
+      "special": [
+        "KURURU-O-S-1",
+        "KURURU-O-S-2",
+        "KURURU-O-S-3",
+        "KURURU-O-S-4"
+      ]
+    },
+    "サリヤ": {
+      "normal": [
+        "SARIYA-O-N-1",
+        "SARIYA-O-N-2",
+        "SARIYA-O-N-3",
+        "SARIYA-O-N-4",
+        "SARIYA-O-N-5",
+        "SARIYA-O-N-6",
+        "SARIYA-O-N-7"
+      ],
+      "special": [
+        "SARIYA-O-S-1",
+        "SARIYA-O-S-2",
+        "SARIYA-O-S-3",
+        "SARIYA-O-S-4"
+      ]
+    },
+    "ライラ": {
+      "normal": [
+        "RAIRA-O-N-1",
+        "RAIRA-O-N-2",
+        "RAIRA-O-N-3",
+        "RAIRA-O-N-4",
+        "RAIRA-O-N-5",
+        "RAIRA-O-N-6",
+        "RAIRA-O-N-7"
+      ],
+      "special": [
+        "RAIRA-O-S-1",
+        "RAIRA-O-S-2",
+        "RAIRA-O-S-3",
+        "RAIRA-O-S-4"
+      ]
+    },
+    "ウツロ": {
+      "normal": [
+        "UTSURO-O-N-1",
+        "UTSURO-O-N-2",
+        "UTSURO-O-N-3",
+        "UTSURO-O-N-4",
+        "UTSURO-O-N-5",
+        "UTSURO-O-N-6",
+        "UTSURO-O-N-7"
+      ],
+      "special": [
+        "UTSURO-O-S-1",
+        "UTSURO-O-S-2",
+        "UTSURO-O-S-3",
+        "UTSURO-O-S-4"
+      ]
+    },
+    "コルヌ": {
+      "normal": [
+        "KORUNU-O-N-1",
+        "KORUNU-O-N-2",
+        "KORUNU-O-N-3",
+        "KORUNU-O-N-4",
+        "KORUNU-O-N-5",
+        "KORUNU-O-N-6",
+        "KORUNU-O-N-7"
+      ],
+      "special": [
+        "KORUNU-O-S-1",
+        "KORUNU-O-S-2",
+        "KORUNU-O-S-3",
+        "KORUNU-O-S-4"
+      ]
+    },
+    "メグミ": {
+      "normal": [
+        "MEGUMI-O-N-1",
+        "MEGUMI-O-N-2",
+        "MEGUMI-O-N-3",
+        "MEGUMI-O-N-4",
+        "MEGUMI-O-N-5",
+        "MEGUMI-O-N-6",
+        "MEGUMI-O-N-7"
+      ],
+      "special": [
+        "MEGUMI-O-S-1",
+        "MEGUMI-O-S-2",
+        "MEGUMI-O-S-3",
+        "MEGUMI-O-S-4"
+      ]
+    }
+  },
+  "pairs": [
+    {
+      "id": "00_01",
+      "megami": [
+        "ユリナ",
+        "サイネ"
+      ],
+      "indices": [
+        0,
+        1
+      ],
+      "file": "pairs/00_01.json"
+    },
+    {
+      "id": "00_02",
+      "megami": [
+        "ユリナ",
+        "ヒミカ"
+      ],
+      "indices": [
+        0,
+        2
+      ],
+      "file": "pairs/00_02.json"
+    },
+    {
+      "id": "00_03",
+      "megami": [
+        "ユリナ",
+        "トコヨ"
+      ],
+      "indices": [
+        0,
+        3
+      ],
+      "file": "pairs/00_03.json"
+    },
+    {
+      "id": "00_04",
+      "megami": [
+        "ユリナ",
+        "オボロ"
+      ],
+      "indices": [
+        0,
+        4
+      ],
+      "file": "pairs/00_04.json"
+    },
+    {
+      "id": "00_05",
+      "megami": [
+        "ユリナ",
+        "ユキヒ"
+      ],
+      "indices": [
+        0,
+        5
+      ],
+      "file": "pairs/00_05.json"
+    },
+    {
+      "id": "00_06",
+      "megami": [
+        "ユリナ",
+        "シンラ"
+      ],
+      "indices": [
+        0,
+        6
+      ],
+      "file": "pairs/00_06.json"
+    },
+    {
+      "id": "00_07",
+      "megami": [
+        "ユリナ",
+        "ハガネ"
+      ],
+      "indices": [
+        0,
+        7
+      ],
+      "file": "pairs/00_07.json"
+    },
+    {
+      "id": "00_08",
+      "megami": [
+        "ユリナ",
+        "チカゲ"
+      ],
+      "indices": [
+        0,
+        8
+      ],
+      "file": "pairs/00_08.json"
+    },
+    {
+      "id": "00_09",
+      "megami": [
+        "ユリナ",
+        "クルル"
+      ],
+      "indices": [
+        0,
+        9
+      ],
+      "file": "pairs/00_09.json"
+    },
+    {
+      "id": "00_10",
+      "megami": [
+        "ユリナ",
+        "サリヤ"
+      ],
+      "indices": [
+        0,
+        10
+      ],
+      "file": "pairs/00_10.json"
+    },
+    {
+      "id": "00_11",
+      "megami": [
+        "ユリナ",
+        "ライラ"
+      ],
+      "indices": [
+        0,
+        11
+      ],
+      "file": "pairs/00_11.json"
+    },
+    {
+      "id": "00_12",
+      "megami": [
+        "ユリナ",
+        "ウツロ"
+      ],
+      "indices": [
+        0,
+        12
+      ],
+      "file": "pairs/00_12.json"
+    },
+    {
+      "id": "00_13",
+      "megami": [
+        "ユリナ",
+        "コルヌ"
+      ],
+      "indices": [
+        0,
+        13
+      ],
+      "file": "pairs/00_13.json"
+    },
+    {
+      "id": "00_14",
+      "megami": [
+        "ユリナ",
+        "メグミ"
+      ],
+      "indices": [
+        0,
+        14
+      ],
+      "file": "pairs/00_14.json"
+    },
+    {
+      "id": "01_02",
+      "megami": [
+        "サイネ",
+        "ヒミカ"
+      ],
+      "indices": [
+        1,
+        2
+      ],
+      "file": "pairs/01_02.json"
+    },
+    {
+      "id": "01_03",
+      "megami": [
+        "サイネ",
+        "トコヨ"
+      ],
+      "indices": [
+        1,
+        3
+      ],
+      "file": "pairs/01_03.json"
+    },
+    {
+      "id": "01_04",
+      "megami": [
+        "サイネ",
+        "オボロ"
+      ],
+      "indices": [
+        1,
+        4
+      ],
+      "file": "pairs/01_04.json"
+    },
+    {
+      "id": "01_05",
+      "megami": [
+        "サイネ",
+        "ユキヒ"
+      ],
+      "indices": [
+        1,
+        5
+      ],
+      "file": "pairs/01_05.json"
+    },
+    {
+      "id": "01_06",
+      "megami": [
+        "サイネ",
+        "シンラ"
+      ],
+      "indices": [
+        1,
+        6
+      ],
+      "file": "pairs/01_06.json"
+    },
+    {
+      "id": "01_07",
+      "megami": [
+        "サイネ",
+        "ハガネ"
+      ],
+      "indices": [
+        1,
+        7
+      ],
+      "file": "pairs/01_07.json"
+    },
+    {
+      "id": "01_08",
+      "megami": [
+        "サイネ",
+        "チカゲ"
+      ],
+      "indices": [
+        1,
+        8
+      ],
+      "file": "pairs/01_08.json"
+    },
+    {
+      "id": "01_09",
+      "megami": [
+        "サイネ",
+        "クルル"
+      ],
+      "indices": [
+        1,
+        9
+      ],
+      "file": "pairs/01_09.json"
+    },
+    {
+      "id": "01_10",
+      "megami": [
+        "サイネ",
+        "サリヤ"
+      ],
+      "indices": [
+        1,
+        10
+      ],
+      "file": "pairs/01_10.json"
+    },
+    {
+      "id": "01_11",
+      "megami": [
+        "サイネ",
+        "ライラ"
+      ],
+      "indices": [
+        1,
+        11
+      ],
+      "file": "pairs/01_11.json"
+    },
+    {
+      "id": "01_12",
+      "megami": [
+        "サイネ",
+        "ウツロ"
+      ],
+      "indices": [
+        1,
+        12
+      ],
+      "file": "pairs/01_12.json"
+    },
+    {
+      "id": "01_13",
+      "megami": [
+        "サイネ",
+        "コルヌ"
+      ],
+      "indices": [
+        1,
+        13
+      ],
+      "file": "pairs/01_13.json"
+    },
+    {
+      "id": "01_14",
+      "megami": [
+        "サイネ",
+        "メグミ"
+      ],
+      "indices": [
+        1,
+        14
+      ],
+      "file": "pairs/01_14.json"
+    },
+    {
+      "id": "02_03",
+      "megami": [
+        "ヒミカ",
+        "トコヨ"
+      ],
+      "indices": [
+        2,
+        3
+      ],
+      "file": "pairs/02_03.json"
+    },
+    {
+      "id": "02_04",
+      "megami": [
+        "ヒミカ",
+        "オボロ"
+      ],
+      "indices": [
+        2,
+        4
+      ],
+      "file": "pairs/02_04.json"
+    },
+    {
+      "id": "02_05",
+      "megami": [
+        "ヒミカ",
+        "ユキヒ"
+      ],
+      "indices": [
+        2,
+        5
+      ],
+      "file": "pairs/02_05.json"
+    },
+    {
+      "id": "02_06",
+      "megami": [
+        "ヒミカ",
+        "シンラ"
+      ],
+      "indices": [
+        2,
+        6
+      ],
+      "file": "pairs/02_06.json"
+    },
+    {
+      "id": "02_07",
+      "megami": [
+        "ヒミカ",
+        "ハガネ"
+      ],
+      "indices": [
+        2,
+        7
+      ],
+      "file": "pairs/02_07.json"
+    },
+    {
+      "id": "02_08",
+      "megami": [
+        "ヒミカ",
+        "チカゲ"
+      ],
+      "indices": [
+        2,
+        8
+      ],
+      "file": "pairs/02_08.json"
+    },
+    {
+      "id": "02_09",
+      "megami": [
+        "ヒミカ",
+        "クルル"
+      ],
+      "indices": [
+        2,
+        9
+      ],
+      "file": "pairs/02_09.json"
+    },
+    {
+      "id": "02_10",
+      "megami": [
+        "ヒミカ",
+        "サリヤ"
+      ],
+      "indices": [
+        2,
+        10
+      ],
+      "file": "pairs/02_10.json"
+    },
+    {
+      "id": "02_11",
+      "megami": [
+        "ヒミカ",
+        "ライラ"
+      ],
+      "indices": [
+        2,
+        11
+      ],
+      "file": "pairs/02_11.json"
+    },
+    {
+      "id": "02_12",
+      "megami": [
+        "ヒミカ",
+        "ウツロ"
+      ],
+      "indices": [
+        2,
+        12
+      ],
+      "file": "pairs/02_12.json"
+    },
+    {
+      "id": "02_13",
+      "megami": [
+        "ヒミカ",
+        "コルヌ"
+      ],
+      "indices": [
+        2,
+        13
+      ],
+      "file": "pairs/02_13.json"
+    },
+    {
+      "id": "02_14",
+      "megami": [
+        "ヒミカ",
+        "メグミ"
+      ],
+      "indices": [
+        2,
+        14
+      ],
+      "file": "pairs/02_14.json"
+    },
+    {
+      "id": "03_04",
+      "megami": [
+        "トコヨ",
+        "オボロ"
+      ],
+      "indices": [
+        3,
+        4
+      ],
+      "file": "pairs/03_04.json"
+    },
+    {
+      "id": "03_05",
+      "megami": [
+        "トコヨ",
+        "ユキヒ"
+      ],
+      "indices": [
+        3,
+        5
+      ],
+      "file": "pairs/03_05.json"
+    },
+    {
+      "id": "03_06",
+      "megami": [
+        "トコヨ",
+        "シンラ"
+      ],
+      "indices": [
+        3,
+        6
+      ],
+      "file": "pairs/03_06.json"
+    },
+    {
+      "id": "03_07",
+      "megami": [
+        "トコヨ",
+        "ハガネ"
+      ],
+      "indices": [
+        3,
+        7
+      ],
+      "file": "pairs/03_07.json"
+    },
+    {
+      "id": "03_08",
+      "megami": [
+        "トコヨ",
+        "チカゲ"
+      ],
+      "indices": [
+        3,
+        8
+      ],
+      "file": "pairs/03_08.json"
+    },
+    {
+      "id": "03_09",
+      "megami": [
+        "トコヨ",
+        "クルル"
+      ],
+      "indices": [
+        3,
+        9
+      ],
+      "file": "pairs/03_09.json"
+    },
+    {
+      "id": "03_10",
+      "megami": [
+        "トコヨ",
+        "サリヤ"
+      ],
+      "indices": [
+        3,
+        10
+      ],
+      "file": "pairs/03_10.json"
+    },
+    {
+      "id": "03_11",
+      "megami": [
+        "トコヨ",
+        "ライラ"
+      ],
+      "indices": [
+        3,
+        11
+      ],
+      "file": "pairs/03_11.json"
+    },
+    {
+      "id": "03_12",
+      "megami": [
+        "トコヨ",
+        "ウツロ"
+      ],
+      "indices": [
+        3,
+        12
+      ],
+      "file": "pairs/03_12.json"
+    },
+    {
+      "id": "03_13",
+      "megami": [
+        "トコヨ",
+        "コルヌ"
+      ],
+      "indices": [
+        3,
+        13
+      ],
+      "file": "pairs/03_13.json"
+    },
+    {
+      "id": "03_14",
+      "megami": [
+        "トコヨ",
+        "メグミ"
+      ],
+      "indices": [
+        3,
+        14
+      ],
+      "file": "pairs/03_14.json"
+    },
+    {
+      "id": "04_05",
+      "megami": [
+        "オボロ",
+        "ユキヒ"
+      ],
+      "indices": [
+        4,
+        5
+      ],
+      "file": "pairs/04_05.json"
+    },
+    {
+      "id": "04_06",
+      "megami": [
+        "オボロ",
+        "シンラ"
+      ],
+      "indices": [
+        4,
+        6
+      ],
+      "file": "pairs/04_06.json"
+    },
+    {
+      "id": "04_07",
+      "megami": [
+        "オボロ",
+        "ハガネ"
+      ],
+      "indices": [
+        4,
+        7
+      ],
+      "file": "pairs/04_07.json"
+    },
+    {
+      "id": "04_08",
+      "megami": [
+        "オボロ",
+        "チカゲ"
+      ],
+      "indices": [
+        4,
+        8
+      ],
+      "file": "pairs/04_08.json"
+    },
+    {
+      "id": "04_09",
+      "megami": [
+        "オボロ",
+        "クルル"
+      ],
+      "indices": [
+        4,
+        9
+      ],
+      "file": "pairs/04_09.json"
+    },
+    {
+      "id": "04_10",
+      "megami": [
+        "オボロ",
+        "サリヤ"
+      ],
+      "indices": [
+        4,
+        10
+      ],
+      "file": "pairs/04_10.json"
+    },
+    {
+      "id": "04_11",
+      "megami": [
+        "オボロ",
+        "ライラ"
+      ],
+      "indices": [
+        4,
+        11
+      ],
+      "file": "pairs/04_11.json"
+    },
+    {
+      "id": "04_12",
+      "megami": [
+        "オボロ",
+        "ウツロ"
+      ],
+      "indices": [
+        4,
+        12
+      ],
+      "file": "pairs/04_12.json"
+    },
+    {
+      "id": "04_13",
+      "megami": [
+        "オボロ",
+        "コルヌ"
+      ],
+      "indices": [
+        4,
+        13
+      ],
+      "file": "pairs/04_13.json"
+    },
+    {
+      "id": "04_14",
+      "megami": [
+        "オボロ",
+        "メグミ"
+      ],
+      "indices": [
+        4,
+        14
+      ],
+      "file": "pairs/04_14.json"
+    },
+    {
+      "id": "05_06",
+      "megami": [
+        "ユキヒ",
+        "シンラ"
+      ],
+      "indices": [
+        5,
+        6
+      ],
+      "file": "pairs/05_06.json"
+    },
+    {
+      "id": "05_07",
+      "megami": [
+        "ユキヒ",
+        "ハガネ"
+      ],
+      "indices": [
+        5,
+        7
+      ],
+      "file": "pairs/05_07.json"
+    },
+    {
+      "id": "05_08",
+      "megami": [
+        "ユキヒ",
+        "チカゲ"
+      ],
+      "indices": [
+        5,
+        8
+      ],
+      "file": "pairs/05_08.json"
+    },
+    {
+      "id": "05_09",
+      "megami": [
+        "ユキヒ",
+        "クルル"
+      ],
+      "indices": [
+        5,
+        9
+      ],
+      "file": "pairs/05_09.json"
+    },
+    {
+      "id": "05_10",
+      "megami": [
+        "ユキヒ",
+        "サリヤ"
+      ],
+      "indices": [
+        5,
+        10
+      ],
+      "file": "pairs/05_10.json"
+    },
+    {
+      "id": "05_11",
+      "megami": [
+        "ユキヒ",
+        "ライラ"
+      ],
+      "indices": [
+        5,
+        11
+      ],
+      "file": "pairs/05_11.json"
+    },
+    {
+      "id": "05_12",
+      "megami": [
+        "ユキヒ",
+        "ウツロ"
+      ],
+      "indices": [
+        5,
+        12
+      ],
+      "file": "pairs/05_12.json"
+    },
+    {
+      "id": "05_13",
+      "megami": [
+        "ユキヒ",
+        "コルヌ"
+      ],
+      "indices": [
+        5,
+        13
+      ],
+      "file": "pairs/05_13.json"
+    },
+    {
+      "id": "05_14",
+      "megami": [
+        "ユキヒ",
+        "メグミ"
+      ],
+      "indices": [
+        5,
+        14
+      ],
+      "file": "pairs/05_14.json"
+    },
+    {
+      "id": "06_07",
+      "megami": [
+        "シンラ",
+        "ハガネ"
+      ],
+      "indices": [
+        6,
+        7
+      ],
+      "file": "pairs/06_07.json"
+    },
+    {
+      "id": "06_08",
+      "megami": [
+        "シンラ",
+        "チカゲ"
+      ],
+      "indices": [
+        6,
+        8
+      ],
+      "file": "pairs/06_08.json"
+    },
+    {
+      "id": "06_09",
+      "megami": [
+        "シンラ",
+        "クルル"
+      ],
+      "indices": [
+        6,
+        9
+      ],
+      "file": "pairs/06_09.json"
+    },
+    {
+      "id": "06_10",
+      "megami": [
+        "シンラ",
+        "サリヤ"
+      ],
+      "indices": [
+        6,
+        10
+      ],
+      "file": "pairs/06_10.json"
+    },
+    {
+      "id": "06_11",
+      "megami": [
+        "シンラ",
+        "ライラ"
+      ],
+      "indices": [
+        6,
+        11
+      ],
+      "file": "pairs/06_11.json"
+    },
+    {
+      "id": "06_12",
+      "megami": [
+        "シンラ",
+        "ウツロ"
+      ],
+      "indices": [
+        6,
+        12
+      ],
+      "file": "pairs/06_12.json"
+    },
+    {
+      "id": "06_13",
+      "megami": [
+        "シンラ",
+        "コルヌ"
+      ],
+      "indices": [
+        6,
+        13
+      ],
+      "file": "pairs/06_13.json"
+    },
+    {
+      "id": "06_14",
+      "megami": [
+        "シンラ",
+        "メグミ"
+      ],
+      "indices": [
+        6,
+        14
+      ],
+      "file": "pairs/06_14.json"
+    },
+    {
+      "id": "07_08",
+      "megami": [
+        "ハガネ",
+        "チカゲ"
+      ],
+      "indices": [
+        7,
+        8
+      ],
+      "file": "pairs/07_08.json"
+    },
+    {
+      "id": "07_09",
+      "megami": [
+        "ハガネ",
+        "クルル"
+      ],
+      "indices": [
+        7,
+        9
+      ],
+      "file": "pairs/07_09.json"
+    },
+    {
+      "id": "07_10",
+      "megami": [
+        "ハガネ",
+        "サリヤ"
+      ],
+      "indices": [
+        7,
+        10
+      ],
+      "file": "pairs/07_10.json"
+    },
+    {
+      "id": "07_11",
+      "megami": [
+        "ハガネ",
+        "ライラ"
+      ],
+      "indices": [
+        7,
+        11
+      ],
+      "file": "pairs/07_11.json"
+    },
+    {
+      "id": "07_12",
+      "megami": [
+        "ハガネ",
+        "ウツロ"
+      ],
+      "indices": [
+        7,
+        12
+      ],
+      "file": "pairs/07_12.json"
+    },
+    {
+      "id": "07_13",
+      "megami": [
+        "ハガネ",
+        "コルヌ"
+      ],
+      "indices": [
+        7,
+        13
+      ],
+      "file": "pairs/07_13.json"
+    },
+    {
+      "id": "07_14",
+      "megami": [
+        "ハガネ",
+        "メグミ"
+      ],
+      "indices": [
+        7,
+        14
+      ],
+      "file": "pairs/07_14.json"
+    },
+    {
+      "id": "08_09",
+      "megami": [
+        "チカゲ",
+        "クルル"
+      ],
+      "indices": [
+        8,
+        9
+      ],
+      "file": "pairs/08_09.json"
+    },
+    {
+      "id": "08_10",
+      "megami": [
+        "チカゲ",
+        "サリヤ"
+      ],
+      "indices": [
+        8,
+        10
+      ],
+      "file": "pairs/08_10.json"
+    },
+    {
+      "id": "08_11",
+      "megami": [
+        "チカゲ",
+        "ライラ"
+      ],
+      "indices": [
+        8,
+        11
+      ],
+      "file": "pairs/08_11.json"
+    },
+    {
+      "id": "08_12",
+      "megami": [
+        "チカゲ",
+        "ウツロ"
+      ],
+      "indices": [
+        8,
+        12
+      ],
+      "file": "pairs/08_12.json"
+    },
+    {
+      "id": "08_13",
+      "megami": [
+        "チカゲ",
+        "コルヌ"
+      ],
+      "indices": [
+        8,
+        13
+      ],
+      "file": "pairs/08_13.json"
+    },
+    {
+      "id": "08_14",
+      "megami": [
+        "チカゲ",
+        "メグミ"
+      ],
+      "indices": [
+        8,
+        14
+      ],
+      "file": "pairs/08_14.json"
+    },
+    {
+      "id": "09_10",
+      "megami": [
+        "クルル",
+        "サリヤ"
+      ],
+      "indices": [
+        9,
+        10
+      ],
+      "file": "pairs/09_10.json"
+    },
+    {
+      "id": "09_11",
+      "megami": [
+        "クルル",
+        "ライラ"
+      ],
+      "indices": [
+        9,
+        11
+      ],
+      "file": "pairs/09_11.json"
+    },
+    {
+      "id": "09_12",
+      "megami": [
+        "クルル",
+        "ウツロ"
+      ],
+      "indices": [
+        9,
+        12
+      ],
+      "file": "pairs/09_12.json"
+    },
+    {
+      "id": "09_13",
+      "megami": [
+        "クルル",
+        "コルヌ"
+      ],
+      "indices": [
+        9,
+        13
+      ],
+      "file": "pairs/09_13.json"
+    },
+    {
+      "id": "09_14",
+      "megami": [
+        "クルル",
+        "メグミ"
+      ],
+      "indices": [
+        9,
+        14
+      ],
+      "file": "pairs/09_14.json"
+    },
+    {
+      "id": "10_11",
+      "megami": [
+        "サリヤ",
+        "ライラ"
+      ],
+      "indices": [
+        10,
+        11
+      ],
+      "file": "pairs/10_11.json"
+    },
+    {
+      "id": "10_12",
+      "megami": [
+        "サリヤ",
+        "ウツロ"
+      ],
+      "indices": [
+        10,
+        12
+      ],
+      "file": "pairs/10_12.json"
+    },
+    {
+      "id": "10_13",
+      "megami": [
+        "サリヤ",
+        "コルヌ"
+      ],
+      "indices": [
+        10,
+        13
+      ],
+      "file": "pairs/10_13.json"
+    },
+    {
+      "id": "10_14",
+      "megami": [
+        "サリヤ",
+        "メグミ"
+      ],
+      "indices": [
+        10,
+        14
+      ],
+      "file": "pairs/10_14.json"
+    },
+    {
+      "id": "11_12",
+      "megami": [
+        "ライラ",
+        "ウツロ"
+      ],
+      "indices": [
+        11,
+        12
+      ],
+      "file": "pairs/11_12.json"
+    },
+    {
+      "id": "11_13",
+      "megami": [
+        "ライラ",
+        "コルヌ"
+      ],
+      "indices": [
+        11,
+        13
+      ],
+      "file": "pairs/11_13.json"
+    },
+    {
+      "id": "11_14",
+      "megami": [
+        "ライラ",
+        "メグミ"
+      ],
+      "indices": [
+        11,
+        14
+      ],
+      "file": "pairs/11_14.json"
+    },
+    {
+      "id": "12_13",
+      "megami": [
+        "ウツロ",
+        "コルヌ"
+      ],
+      "indices": [
+        12,
+        13
+      ],
+      "file": "pairs/12_13.json"
+    },
+    {
+      "id": "12_14",
+      "megami": [
+        "ウツロ",
+        "メグミ"
+      ],
+      "indices": [
+        12,
+        14
+      ],
+      "file": "pairs/12_14.json"
+    },
+    {
+      "id": "13_14",
+      "megami": [
+        "コルヌ",
+        "メグミ"
+      ],
+      "indices": [
+        13,
+        14
+      ],
+      "file": "pairs/13_14.json"
+    }
+  ],
+  "distilled_model_file": "distilled_deckgen.json",
+  "distilled_metrics": {
+    "top1_acc": 0.5586,
+    "kl_div": 0.2003,
+    "deck_overlap_rate": 0.9623,
+    "value_mae": 0.0254,
+    "value_mae_completed": 0.0289,
+    "train_samples": 436590,
+    "val_samples": 48510,
+    "param_count": 160166,
+    "model_bytes": 237618
+  }
+}
